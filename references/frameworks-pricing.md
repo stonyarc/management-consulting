@@ -34,30 +34,30 @@ or you sell high-volume self-serve with no sales conversation.
    feel the problem. A CFO cares about cost savings; a CTO cares about engineering hours.
    Output: named segment profiles with prioritized pain points.
 
-2. **Quantify value drivers in dollar terms.** For each segment, identify 3-5 ways your
+2. **Quantify value drivers in euro terms.** For each segment, identify 3-5 ways your
    product delivers measurable value. Work with product, sales, and customer success to
    translate into money.
    - "Reduces warehouse picking errors by 40%. Facility processing 10,000 orders/day
-     at $12/error = $48,000/month saved."
+     at €12/error = €48,000/month saved."
    - "AI anomaly detection cuts false positives 70%, saving each analyst 15 hrs/week.
-     At $60/hr fully loaded = $46,800/year per analyst."
-   Output: Value Hypothesis Matrix — features mapped to dollar-denominated benefits per segment.
+     At €60/hr fully loaded = €46,800/year per analyst."
+   Output: Value Hypothesis Matrix — features mapped to euro-denominated benefits per segment.
 
 3. **Gather hard evidence.** Collect case studies, pilot data, and customer testimonials
-   documenting real outcomes ("reduced inventory carrying costs by $200K/year"). Without
+   documenting real outcomes ("reduced inventory carrying costs by €200K/year"). Without
    documented proof, the price collapses when procurement pushes back. Minimum: 3 case
    studies with quantified outcomes before any price increase.
 
 4. **Set a value-to-price ratio.** Capture 10-25% of the value you create. If you save
-   a customer $500K/year, price at $50K-$125K. This gives the buyer a 4-10x ROI, making
+   a customer €500K/year, price at €50K-€125K. This gives the buyer a 4-10x ROI, making
    internal justification straightforward.
-   - Example: $95K/year total value (labor savings + risk reduction). Competitive market
-     with some alternatives. Target 20-30% capture = $19K-$28.5K/year price range.
+   - Example: €95K/year total value (labor savings + risk reduction). Competitive market
+     with some alternatives. Target 20-30% capture = €19K-€28.5K/year price range.
 
 5. **Build tiered pricing.** Offer 3 tiers (good/better/best) aligned to different value
    levels. The customer picks scope, not discount. Map features to tiers based on their
    contribution to value, not their development cost.
-   - "Pro: $24,000/year (~25% of value) for up to 5 analysts, unlimited alerts, standard
+   - "Pro: €24,000/year (~25% of value) for up to 5 analysts, unlimited alerts, standard
      integrations. Enterprise: custom pricing for >5 analysts, advanced integrations, SLA."
 
 6. **Arm sales with a value calculator.** Build a simple tool (spreadsheet or interactive)
@@ -72,7 +72,7 @@ or you sell high-volume self-serve with no sales conversation.
 
 **Good:**
 > "Our platform reduces warehouse picking errors by 40%, which for a facility processing
-> 10,000 orders/day at $12/error saves $48,000/month. We price at $9,500/month — a 5x
+> 10,000 orders/day at €12/error saves €48,000/month. We price at €9,500/month — a 5x
 > ROI payback within the first 30 days."
 
 Why it works: specific outcome, tied to the customer's actual operations, quantified,
@@ -80,25 +80,25 @@ with a clear ROI ratio.
 
 **Bad:**
 > "Our platform is the best in the market and provides tremendous value to warehouse
-> operations. Pricing starts at $9,500/month."
+> operations. Pricing starts at €9,500/month."
 
 Why it fails: "value" does zero work without a number attached. No quantification, no
 connection to customer economics, no evidence.
 
 **Good (consulting engagement):**
 > "This engagement redesigns your procurement workflow. Based on our audit, you're losing
-> $1.2M/year to maverick spending. Our fee is $180K — if we achieve even half the projected
+> €1.2M/year to maverick spending. Our fee is €180K — if we achieve even half the projected
 > savings, you see a 3.3x return in year one."
 
 **Bad (consulting engagement):**
-> "Our rate is $350/hour. We estimate 500 hours, totaling $175K."
+> "Our rate is €350/hour. We estimate 500 hours, totaling €175K."
 
 Why it fails: hourly pricing dressed up as a proposal. The client sees cost, not outcome.
 
 ### Common Mistakes
 
 1. **Stopping at qualitative benefits.** "Improves efficiency" is not value-based pricing.
-   The real work is translating "better" into "$X saved" or "$Y gained." Requires deep
+   The real work is translating "better" into "€X saved" or "€Y gained." Requires deep
    customer empathy and access to their internal cost data.
 
 2. **No sales enablement.** Building a value model but failing to equip sales with ROI
@@ -195,22 +195,22 @@ differentiated, or competitors have structurally lower costs.
 ### Good vs. Bad Output
 
 **Good:**
-> "Unit COGS: $42.30 (materials $28.10, labor $9.20, packaging $5.00). Overhead allocation:
-> $11.70/unit. Total unit cost: $54.00. At 35% markup, retail price = $72.90. Market comp
-> range: $65-$85, so mid-market positioning. Review trigger: if materials cost moves +/-10%,
+> "Unit COGS: €42.30 (materials €28.10, labor €9.20, packaging €5.00). Overhead allocation:
+> €11.70/unit. Total unit cost: €54.00. At 35% markup, retail price = €72.90. Market comp
+> range: €65-€85, so mid-market positioning. Review trigger: if materials cost moves +/-10%,
 > reprice within 2 weeks."
 
 Why it works: transparent breakdown, justified markup, market-validated, with a review trigger.
 
 **Bad:**
-> "Our costs are about $50 per unit. We add 40%. Price is $70."
+> "Our costs are about €50 per unit. We add 40%. Price is €70."
 
-Why it fails: "about $50" signals imprecise costing. No breakdown, no overhead allocation,
+Why it fails: "about €50" signals imprecise costing. No breakdown, no overhead allocation,
 no market validation, no review plan. A guess with a markup.
 
 **Good (services/contracting):**
 > "Materials + subcontractor costs passed through at actual. Our markup: 15% on materials,
-> 20% on labor. Monthly cost reconciliation with client. Cap: total project cost NTE $285K
+> 20% on labor. Monthly cost reconciliation with client. Cap: total project cost NTE €285K
 > without change order."
 
 **Bad (services):**
@@ -237,8 +237,8 @@ disputes and offers no incentive to control costs.
    Boeing and Lockheed Martin have delivered billions in cost overruns on cost-plus defense
    contracts. Pair cost-plus with explicit cost reduction targets.
 
-5. **Ignoring price elasticity.** If customers would pay $120 but cost-plus yields $73,
-   you give away $47 in potential margin. If cost-plus yields $73 but customers see $55
+5. **Ignoring price elasticity.** If customers would pay €120 but cost-plus yields €73,
+   you give away €47 in potential margin. If cost-plus yields €73 but customers see €55
    value, you will not sell. Cost-plus is blind to demand.
 
 ### When It Breaks Down
@@ -300,9 +300,9 @@ or competitors are VC-subsidized and pricing irrationally.
 
 3. **Normalize for apples-to-apples comparison.** Adjust for features included, contract
    terms, support level, implementation costs, and total cost of ownership (TCO).
-   - Competitor A: $50/seat/month but includes onboarding worth $5K.
-   - Competitor B: $40/seat/month but charges $10K for onboarding.
-   - At 50 seats over 12 months: A = $30K total. B = $34K total. B is actually more
+   - Competitor A: €50/seat/month but includes onboarding worth €5K.
+   - Competitor B: €40/seat/month but charges €10K for onboarding.
+   - At 50 seats over 12 months: A = €30K total. B = €34K total. B is actually more
      expensive despite the lower sticker price.
 
 4. **Choose positioning strategy.**
@@ -326,29 +326,29 @@ or competitors are VC-subsidized and pricing irrationally.
 
 **Good:**
 > "Competitive analysis (Q1 2026): 6 direct competitors analyzed. Price range for comparable
-> tier: $35-$62/seat/month. Median: $47. Our price: $52 — positioned 11% above median,
+> tier: €35-€62/seat/month. Median: €47. Our price: €52 — positioned 11% above median,
 > justified by unique Salesforce integration (saves ~4 hrs/week per rep). Win rate vs. this
 > set: 38%, stable QoQ. Price is not the primary loss reason — implementation timeline is.
-> Recommendation: hold at $52."
+> Recommendation: hold at €52."
 
 Why it works: specific data, normalized comparison, positioning rationale tied to
 differentiation, connected to win/loss data, actionable.
 
 **Bad:**
-> "We looked at competitor prices. Most charge $35-$60. We should price around $45 to be
+> "We looked at competitor prices. Most charge €35-€60. We should price around €45 to be
 > competitive."
 
 Why it fails: no normalization, no rationale, no connection to differentiation or win/loss.
-"Around $45" is defaulting to the middle, not a strategy.
+"Around €45" is defaulting to the middle, not a strategy.
 
 **Good (retail):**
-> "Wireless earbuds $50-$100 segment. Tracked 8 SKUs across 4 competitors weekly. Our unit
-> at $79 is 5% below Apple ($84) and 12% above Samsung ($71). Elasticity testing: -0.3%
-> volume per 1% price increase. Dropping to $71 gains ~2.4% volume but sacrifices $8/unit
+> "Wireless earbuds €50-€100 segment. Tracked 8 SKUs across 4 competitors weekly. Our unit
+> at €79 is 5% below Apple (€84) and 12% above Samsung (€71). Elasticity testing: -0.3%
+> volume per 1% price increase. Dropping to €71 gains ~2.4% volume but sacrifices €8/unit
 > margin — net negative. Recommendation: hold."
 
 **Bad (retail):**
-> "Samsung dropped to $71. We should match."
+> "Samsung dropped to €71. We should match."
 
 Why it fails: reactive, no elasticity analysis, no margin impact. Matching without
 understanding why they cut (clearance? new model? loss leader?) starts a race to the bottom.
@@ -367,8 +367,8 @@ understanding why they cut (clearance? new model? loss leader?) starts a race to
    learns to wait for discounts. Especially destructive in oligopolies. Compete on service,
    speed, or bundling. If you must respond, use a temporary promotion, not a permanent cut.
 
-4. **Neglecting your own cost structure.** If your costs are $40/unit and you match at $42,
-   you earn 5% margin while the competitor (at $30 cost) earns 29%. You cannot sustain that.
+4. **Neglecting your own cost structure.** If your costs are €40/unit and you match at €42,
+   you earn 5% margin while the competitor (at €30 cost) earns 29%. You cannot sustain that.
    Always validate competitive prices against your cost floor.
 
 ### When It Breaks Down
@@ -382,8 +382,8 @@ understanding why they cut (clearance? new model? loss leader?) starts a race to
   that doesn't need profitability.
 - **Differentiated or niche products.** If you solve a problem no competitor addresses,
   competitive pricing anchors to an irrelevant comparison set.
-- **High-variability services.** A $200/hr consultant who solves the problem in 10 hours
-  is cheaper than a $100/hr consultant who takes 30. Price comparison is misleading.
+- **High-variability services.** A €200/hr consultant who solves the problem in 10 hours
+  is cheaper than a €100/hr consultant who takes 30. Price comparison is misleading.
 
 ### Best Combinations
 
@@ -546,10 +546,10 @@ high-marginal-cost products, or complex products requiring human onboarding.
 
 - Large addressable market (>100K potential users) to make 2-5% conversion viable
 - Product delivers clear value in self-serve without human assistance
-- Marginal cost per free user is low (<$1/month)
+- Marginal cost per free user is low (<€1/month)
 - Natural usage growth creates upgrade triggers (need more seats, storage, features)
 
-**Skip it when:** TAM is small (5,000 companies), each user costs $5-10/month to serve,
+**Skip it when:** TAM is small (5,000 companies), each user costs €5-10/month to serve,
 or the product requires a 2-hour onboarding call to deliver value.
 
 ### Step-by-Step Workflow
@@ -593,8 +593,8 @@ or the product requires a 2-hour onboarding call to deliver value.
 ### Good vs. Bad Output
 
 **Good (tier design):**
-> "Free: 3 projects, 1 user, 100MB storage, community support. Pro ($12/mo): unlimited
-> projects, 5 users, 10GB, email support. Team ($29/user/mo): Pro + SSO, audit logs, API,
+> "Free: 3 projects, 1 user, 100MB storage, community support. Pro (€12/mo): unlimited
+> projects, 5 users, 10GB, email support. Team (€29/user/mo): Pro + SSO, audit logs, API,
 > priority support. Upgrade trigger: user creates 4th project (hits 70% of free users by
 > day 30). Conversion target: 4% at 90 days."
 
@@ -602,14 +602,14 @@ Why it works: clear feature differentiation, useful but bounded free tier, trigg
 natural usage, measurable target.
 
 **Bad (tier design):**
-> "Free: basic features. Pro ($15/mo): more features. Enterprise: contact us."
+> "Free: basic features. Pro (€15/mo): more features. Enterprise: contact us."
 
 Why it fails: no specificity, no value metric, no trigger, no target.
 
 **Good (conversion analysis):**
 > "Free base: 45,000. Paid conversions (90 days): 1,890 (4.2%). Median time-to-convert:
 > 23 days. Top trigger: team invite limit (62% of conversions). Cost per free user:
-> $0.34/mo. Converted user LTV: $840. Blended CAC: $112. LTV:CAC = 7.5:1. Recommendation:
+> €0.34/mo. Converted user LTV: €840. Blended CAC: €112. LTV:CAC = 7.5:1. Recommendation:
 > tighten storage from 500MB to 200MB (second-highest infra cost but only 8% of conversions)."
 
 **Bad (conversion analysis):**
@@ -629,7 +629,7 @@ Why it fails: no conversion rate context, no trigger analysis, no cost analysis.
    wall, they never convert. Map the user journey. Identify 2-3 moments where expanded
    capability delivers meaningful additional value. Gate those moments.
 
-3. **Underestimating free user costs.** At 100K+ free users at $0.30/mo, you spend $360K/year
+3. **Underestimating free user costs.** At 100K+ free users at €0.30/mo, you spend €360K/year
    serving users who may never pay. Model free user cost explicitly. If cost exceeds what
    conversion revenue supports at realistic rates, freemium may not be viable.
 
@@ -644,7 +644,7 @@ Why it fails: no conversion rate context, no trigger analysis, no cost analysis.
 
 ### When It Breaks Down
 
-- **High marginal cost per user ($5-10/month).** The math of 2-5% conversion rarely works.
+- **High marginal cost per user (€5-10/month).** The math of 2-5% conversion rarely works.
   Need extremely high LTV or conversion rate to justify serving free users.
 - **Small addressable market.** If TAM is 5,000 companies, giving away the product to 4,750
   and monetizing 250 is not a business model. Use sales-led value-based pricing.

@@ -121,11 +121,11 @@ Strategic management tool for describing, designing, challenging, and pivoting b
 
 **Right Side First (Value Creation)**
 
-4. **Customer Segments.** Be specific. Not "SMEs" but "SaaS companies with 10-50 employees that lack in-house finance teams, burning $200K-$500K/month." Color-code by segment to trace through the entire canvas.
+4. **Customer Segments.** Be specific. Not "SMEs" but "SaaS companies with 10-50 employees that lack in-house finance teams, burning €200K-€500K/month." Color-code by segment to trace through the entire canvas.
 5. **Value Propositions.** For each segment: what problem do you solve? What specific value? Each VP links to a specific segment. If a VP doesn't connect, delete it. Example: "Reduces month-end close from 12 days to 2 days for mid-market SaaS companies."
 6. **Channels.** Map the full channel journey: awareness, evaluation, purchase, delivery, after-sales. Direct vs indirect.
 7. **Customer Relationships.** Personal assistance, self-service, automated, community, co-creation. The nature of the relationship, not the channel.
-8. **Revenue Streams.** For what value do customers pay? Pricing mechanism: fixed, negotiated, auction, usage-based? Assign dollar amounts. Example: "Annual subscription at $499/seat, targeting 500 seats Year 1 = $249,500 ARR."
+8. **Revenue Streams.** For what value do customers pay? Pricing mechanism: fixed, negotiated, auction, usage-based? Assign euro amounts. Example: "Annual subscription at €499/seat, targeting 500 seats Year 1 = €249,500 ARR."
 
 **Left Side (Value Delivery)**
 
@@ -146,7 +146,7 @@ Strategic management tool for describing, designing, challenging, and pivoting b
 
 | Quality | Content | Why |
 |---------|---------|-----|
-| GOOD | "Series A SaaS founders (10-50 employees) with no CFO, burning $200K-$500K/month" | Specific, findable, reachable. |
+| GOOD | "Series A SaaS founders (10-50 employees) with no CFO, burning €200K-€500K/month" | Specific, findable, reachable. |
 | BAD | "SMEs" | Who? What industry? What size? Census category, not customer segment. |
 
 **Value Propositions:**
@@ -160,7 +160,7 @@ Strategic management tool for describing, designing, challenging, and pivoting b
 
 | Quality | Content | Why |
 |---------|---------|-----|
-| GOOD | "Annual subscription $499/seat, 500 seats Y1 = $249,500 ARR" | Model, unit economics, and projection in one note. |
+| GOOD | "Annual subscription €499/seat, 500 seats Y1 = €249,500 ARR" | Model, unit economics, and projection in one note. |
 | BAD | "Subscription" | What kind? What price? Tells you nothing actionable. |
 
 ### Common Mistakes
@@ -216,7 +216,7 @@ A designed zoom-in on two BMC blocks: Value Proposition and Customer Segment. Di
    - Required: minimum for solution to work. "Filing is accepted by IRS."
    - Expected: standard expectation. "Filing completed within 2 hours."
    - Desired: would love but don't expect. "Automatic deduction detection."
-   - Unexpected: beyond imagination. "Proactive planning saves $50K."
+   - Unexpected: beyond imagination. "Proactive planning saves €50K."
 5. **Rank each list by intensity.** Mark top 3-5 per category. People decide for 1-2 reasons and rationalize the rest.
 
 **Phase 2: Value Map (Left Side)**
@@ -252,7 +252,7 @@ A designed zoom-in on two BMC blocks: Value Proposition and Customer Segment. Di
 | Quality | Content | Why |
 |---------|---------|-----|
 | GOOD | "Auto-imports from all 6 sources, reconciles in 3 minutes, flags discrepancies for review" | Directly addresses the specific pain. Quantified. |
-| GOOD | "7.9L/100km fuel economy saves $15/week" | Translates feature into concrete monetary impact. |
+| GOOD | "7.9L/100km fuel economy saves €15/week" | Translates feature into concrete monetary impact. |
 | BAD | "Our software is fast" | Compared to what? Marketing copy, not a pain reliever. |
 | BAD | "Clean taxi" (when the pain is "dirty taxi") | Flipping a pain into its opposite is lazy. Produces commodity value propositions. |
 
@@ -260,7 +260,7 @@ A designed zoom-in on two BMC blocks: Value Proposition and Customer Segment. Di
 
 | Quality | Content | Why |
 |---------|---------|-----|
-| GOOD | "Proactively identifies $12K-$50K in missed deductions based on industry benchmarks" | Unexpected gain. Quantified. Goes beyond what customer asked for. |
+| GOOD | "Proactively identifies €12K-€50K in missed deductions based on industry benchmarks" | Unexpected gain. Quantified. Goes beyond what customer asked for. |
 | BAD | "Saves time" | How much? On what? Indistinguishable from competitors. |
 
 ### Common Mistakes
@@ -339,7 +339,7 @@ Ask: "What would have to be true for this industry to be in a different quadrant
 ### Good vs Bad Output
 
 **Good classification:**
-> "US commercial airlines: Stalemate. Few viable strategies (hub-and-spoke vs point-to-point, both competing on cost/route), small durable advantage (top performers 12-15% ROIC vs average 8-10%, spreads narrow in downturns). Implication: cost discipline, capacity management, avoid differentiation investment that doesn't stick."
+> "European commercial airlines: Stalemate. Few viable strategies (hub-and-spoke vs point-to-point, both competing on cost/route), small durable advantage (top performers 12-15% ROIC vs average 8-10%, spreads narrow in downturns). Implication: cost discipline, capacity management, avoid differentiation investment that doesn't stick."
 
 **Good migration analysis:**
 > "Taxi/ride-hailing migrating Fragmented -> Volume. Pre-2012: local operators, no scalable advantage. Post-Uber/Lyft: network effects create scale advantages. Evidence: 2-player concentration in most markets. Implication: independents face structural disadvantage; compete on niche segments or exit."

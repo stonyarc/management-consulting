@@ -119,20 +119,20 @@ Replace `fill`, `stroke`, and `font-family` values accordingly.
   <!-- Profit -->
   <rect x="10" y="160" width="120" height="50" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
   <text x="70" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#f59e0b">Profit</text>
-  <text x="70" y="200" text-anchor="middle" font-size="10" fill="#94a3b8">$[X]M</text>
+  <text x="70" y="200" text-anchor="middle" font-size="10" fill="#94a3b8">€[X]M</text>
 
   <!-- Revenue branch -->
   <line x1="130" y1="175" x2="180" y2="100" stroke="#22c55e" stroke-width="1.5"/>
   <rect x="180" y="75" width="120" height="50" rx="6" fill="#1e293b" stroke="#22c55e" stroke-width="1.5"/>
   <text x="240" y="97" text-anchor="middle" font-size="12" font-weight="600" fill="#86efac">Revenue</text>
-  <text x="240" y="115" text-anchor="middle" font-size="10" fill="#94a3b8">$[X]M</text>
+  <text x="240" y="115" text-anchor="middle" font-size="10" fill="#94a3b8">€[X]M</text>
 
   <!-- Price x Volume -->
   <line x1="300" y1="90" x2="360" y2="40" stroke="#22c55e" stroke-width="1"/>
   <line x1="300" y1="110" x2="360" y2="140" stroke="#22c55e" stroke-width="1"/>
   <rect x="360" y="15" width="100" height="45" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1"/>
   <text x="410" y="35" text-anchor="middle" font-size="10" fill="#94a3b8">Price</text>
-  <text x="410" y="50" text-anchor="middle" font-size="10" fill="#64748b">$[X]</text>
+  <text x="410" y="50" text-anchor="middle" font-size="10" fill="#64748b">€[X]</text>
   <rect x="360" y="120" width="100" height="45" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1"/>
   <text x="410" y="140" text-anchor="middle" font-size="10" fill="#94a3b8">Volume</text>
   <text x="410" y="155" text-anchor="middle" font-size="10" fill="#64748b">[X] units</text>
@@ -141,17 +141,17 @@ Replace `fill`, `stroke`, and `font-family` values accordingly.
   <line x1="130" y1="195" x2="180" y2="275" stroke="#ef4444" stroke-width="1.5"/>
   <rect x="180" y="250" width="120" height="50" rx="6" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
   <text x="240" y="272" text-anchor="middle" font-size="12" font-weight="600" fill="#fca5a5">Costs</text>
-  <text x="240" y="290" text-anchor="middle" font-size="10" fill="#94a3b8">$[X]M</text>
+  <text x="240" y="290" text-anchor="middle" font-size="10" fill="#94a3b8">€[X]M</text>
 
   <!-- Fixed + Variable -->
   <line x1="300" y1="265" x2="360" y2="230" stroke="#ef4444" stroke-width="1"/>
   <line x1="300" y1="285" x2="360" y2="320" stroke="#ef4444" stroke-width="1"/>
   <rect x="360" y="210" width="100" height="45" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1"/>
   <text x="410" y="230" text-anchor="middle" font-size="10" fill="#94a3b8">Fixed</text>
-  <text x="410" y="245" text-anchor="middle" font-size="10" fill="#64748b">$[X]M</text>
+  <text x="410" y="245" text-anchor="middle" font-size="10" fill="#64748b">€[X]M</text>
   <rect x="360" y="300" width="100" height="45" rx="5" fill="#1e293b" stroke="#475569" stroke-width="1"/>
   <text x="410" y="320" text-anchor="middle" font-size="10" fill="#94a3b8">Variable</text>
-  <text x="410" y="335" text-anchor="middle" font-size="10" fill="#64748b">$[X]M</text>
+  <text x="410" y="335" text-anchor="middle" font-size="10" fill="#64748b">€[X]M</text>
 </svg>
 ```
 
@@ -169,7 +169,7 @@ SVG structure: 6 column rects, a polyline/path for the emotion curve above them,
 
 ## Decision Tree
 
-Binary branching nodes with probabilities and expected values. Root node = the decision. Each branch is labeled with a choice or outcome and a probability (e.g., "P=0.6"). Leaf nodes show the expected value (e.g., "$2.4M") and are color-coded: green for favorable outcomes, red for unfavorable, gray for break-even. Interior decision nodes use diamond shapes; chance nodes use circles.
+Binary branching nodes with probabilities and expected values. Root node = the decision. Each branch is labeled with a choice or outcome and a probability (e.g., "P=0.6"). Leaf nodes show the expected value (e.g., "€2.4M") and are color-coded: green for favorable outcomes, red for unfavorable, gray for break-even. Interior decision nodes use diamond shapes; chance nodes use circles.
 
 SVG structure: diamonds (decisions) and circles (chance nodes) connected by angled lines. Probability labels on each branch. Leaf rects with EV values. Use `fill-opacity` to distinguish node types.
 
@@ -220,11 +220,11 @@ ax.bar(categories, values, bottom=bottoms, color=colors, edgecolor='#1e293b', wi
 # Add value labels
 for i, (cat, val, bot) in enumerate(zip(categories, values, bottoms)):
     y = bot + val/2
-    ax.text(i, y, f'${val:+d}M' if i not in [0, len(values)-1] else f'${val}M',
+    ax.text(i, y, f'€{val:+d}M' if i not in [0, len(values)-1] else f'€{val}M',
             ha='center', va='center', fontsize=10, fontweight='bold', color='white')
 
 ax.set_title('[Title] — Revenue Bridge', fontsize=14, fontweight='bold', pad=15)
-ax.set_ylabel('$M')
+ax.set_ylabel('€M')
 ax.spines[['top', 'right']].set_visible(False)
 plt.tight_layout()
 plt.savefig('/tmp/waterfall.png', dpi=150, bbox_inches='tight')

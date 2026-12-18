@@ -90,7 +90,7 @@ Each slide should have: one headline (a sentence, not a label), one visual, and 
 - **One idea per paragraph.** If a paragraph makes two points, split it.
 - **Lead with the conclusion.** Every section starts with its bottom line, then supports it.
 - **Use active voice.** "We recommend X" not "It is recommended that X."
-- **Numbers need context.** "$5M" means nothing without "vs $3.2M last year" or "representing 12% of revenue."
+- **Numbers need context.** "€5M" means nothing without "vs €3.2M last year" or "representing 12% of revenue."
 - **Cut ruthlessly.** If a sentence doesn't advance the argument, delete it. Strategy memos are not reports -- they drive decisions.
 
 ## Common mistakes in strategy memos

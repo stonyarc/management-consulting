@@ -125,7 +125,7 @@ Coalition for ERP Transformation:
 - Plant Manager - Ohio (frontline credibility, respected by unionized workforce)
 
 Operating model: Weekly 90-min working sessions. Decision authority on
-scope changes up to $500K. Coalition owns the initiative.
+scope changes up to €500K. Coalition owns the initiative.
 ```
 
 **Bad guiding coalition:**

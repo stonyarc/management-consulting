@@ -67,25 +67,25 @@ than diagnostic, or you lack granular P&L data.
 Company: Regional restaurant chain, 12 locations
 Problem: Profit declined 22% YoY despite stable revenue
 
-Revenue: $14.2M (flat YoY) — NOT the problem
-  Avg check: $28 → $31 (+11%) — price increases working
+Revenue: €14.2M (flat YoY) — NOT the problem
+  Avg check: €28 → €31 (+11%) — price increases working
   Covers (volume): 507K → 458K (-10%) — visits declining
     Lunch covers: -18% (remote work trend in region)
     Dinner covers: -3% (stable)
 
-Costs: $12.8M → $13.5M (+5.5%) — PRIMARY PROBLEM
-  Variable: $7.1M → $7.0M (-1.4%) — lower volume helped
-    Food cost/cover: $9.80 → $10.40 (+6%) — commodity inflation
-  Fixed: $5.7M → $6.5M (+14%) — ROOT CAUSE
+Costs: €12.8M → €13.5M (+5.5%) — PRIMARY PROBLEM
+  Variable: €7.1M → €7.0M (-1.4%) — lower volume helped
+    Food cost/cover: €9.80 → €10.40 (+6%) — commodity inflation
+  Fixed: €5.7M → €6.5M (+14%) — ROOT CAUSE
     Rent: +3% (lease escalations, normal)
     Labor: +22% — BIGGEST DRIVER
-      Added 3 sous chefs (+$180K)
+      Added 3 sous chefs (+€180K)
       Overtime up 35% (staffing shortages)
-      Minimum wage increase Q3 (+$95K annualized)
+      Minimum wage increase Q3 (+€95K annualized)
     Insurance: +18% (post-COVID adjustment)
 
-Root cause: Fixed labor costs up $800K while revenue flat.
-Impact: Right-sizing overtime and shifts recovers ~$400-500K → restores
+Root cause: Fixed labor costs up €800K while revenue flat.
+Impact: Right-sizing overtime and shifts recovers ~€400-500K → restores
 ~60% of lost profit.
 
 Secondary: Lunch volume decline (-18%) is structural. Consider converting
@@ -193,7 +193,7 @@ or the business model is too early-stage to have stable driver relationships.
    - Current value
    - Prior period value (for delta analysis)
    - Target value
-   - Sensitivity: "A 1% improvement in this lever produces $X revenue change"
+   - Sensitivity: "A 1% improvement in this lever produces €X revenue change"
 
 6. **Identify the binding constraint.** Which leaf has the most improvement room
    *and* highest revenue sensitivity? That is the highest-leverage opportunity.
@@ -206,45 +206,45 @@ or the business model is too early-stage to have stable driver relationships.
 
 **Good:**
 ```
-North Star: MRR ($420K/month)
+North Star: MRR (€420K/month)
 
-├── New MRR: $65K/mo (+8% MoM)
-│   ├── Inbound: 1,200 leads → 48 closed ($38K)
+├── New MRR: €65K/mo (+8% MoM)
+│   ├── Inbound: 1,200 leads → 48 closed (€38K)
 │   │   ├── Website: 45K visits x 2.7% lead rate
-│   │   └── Close rate: 4% x $790 avg first-month
-│   ├── Outbound: 800 prospects → 22 closed ($17K)
+│   │   └── Close rate: 4% x €790 avg first-month
+│   ├── Outbound: 800 prospects → 22 closed (€17K)
 │   │   ├── 4 SDRs x 200 prospects/mo
-│   │   └── 2.75% close rate x $780 avg
-│   └── Partnerships: 5 referrals → $10K (lumpy)
+│   │   └── 2.75% close rate x €780 avg
+│   └── Partnerships: 5 referrals → €10K (lumpy)
 │
-├── Expansion MRR: $28K/mo (+12% MoM) ← fastest growing
-│   ├── Seat expansion: $18K (2.3 seats/account/quarter)
-│   └── Plan upgrades: $10K (15% Pro → Enterprise)
+├── Expansion MRR: €28K/mo (+12% MoM) ← fastest growing
+│   ├── Seat expansion: €18K (2.3 seats/account/quarter)
+│   └── Plan upgrades: €10K (15% Pro → Enterprise)
 │
-├── Retained MRR: $365K (87% gross retention)
+├── Retained MRR: €365K (87% gross retention)
 │
-└── Churned MRR: -$38K/mo ← PROBLEM
-    ├── Voluntary: $25K (SMB, avg tenure 4.2 months)
-    └── Involuntary: $13K (failed payments, expired cards)
+└── Churned MRR: -€38K/mo ← PROBLEM
+    ├── Voluntary: €25K (SMB, avg tenure 4.2 months)
+    └── Involuntary: €13K (failed payments, expired cards)
 
-Key finding: Involuntary churn ($13K/mo) is 34% of total churn.
-Dunning emails + card updater could recover $8-10K/mo at near-zero cost.
+Key finding: Involuntary churn (€13K/mo) is 34% of total churn.
+Dunning emails + card updater could recover €8-10K/mo at near-zero cost.
 This is the highest-leverage leaf node.
 
 Second priority: SMB voluntary churn (4.2 mo tenure) suggests onboarding
 or product-market fit issue in that segment.
 
 Sensitivity:
-- 1pt inbound close rate improvement (4% → 5%): +$9.5K MRR
-- 1pt gross retention improvement (87% → 88%): +$4.2K MRR
-- Fixing involuntary churn: +$8-10K MRR (one-time operational fix)
+- 1pt inbound close rate improvement (4% → 5%): +€9.5K MRR
+- 1pt gross retention improvement (87% → 88%): +€4.2K MRR
+- Fixing involuntary churn: +€8-10K MRR (one-time operational fix)
 ```
 
 **Bad:**
 ```
 Revenue = Customers x ARPU
 Customers = 530
-ARPU = $790
+ARPU = €790
 Revenue is growing. Need more customers.
 ```
 
@@ -320,10 +320,10 @@ economics), or how to capture it (that is strategy).
    cause of most TAM inflation.
 
 2. **Choose your calculation approach:**
-   - **Top-down:** Industry reports → apply filters. "US accounting software $12B
-     (Gartner) → cloud 45% → SMB 30% → TAM = $1.62B."
+   - **Top-down:** Industry reports → apply filters. "European accounting software €12B
+     (Gartner) → cloud 45% → SMB 30% → TAM = €1.62B."
    - **Bottom-up (preferred by sophisticated investors):** Unit economics. "650K SMBs
-     with 10-200 employees x $2,400/yr ACV = $1.56B."
+     with 10-200 employees x €2,400/yr ACV = €1.56B."
    - **Value-theory:** Total economic value if entire market adopted. Useful for new
      categories with no market data.
    - **Best practice:** Calculate BOTH top-down and bottom-up. If they diverge >2x,
@@ -364,40 +364,40 @@ economics), or how to capture it (that is strategy).
 Product: AI contract review for mid-market legal departments
 
 TAM (Top-down):
-- US legal tech: $28B (Grand View Research 2025)
-- Contract management: 12% → $3.4B
-- AI-powered: 18% of contract mgmt → $612M
+- European legal tech: €28B (Grand View Research 2025)
+- Contract management: 12% → €3.4B
+- AI-powered: 18% of contract mgmt → €612M
 
 TAM (Bottom-up):
-- 38K US companies, 500-5K employees, in-house legal
+- 38K European companies, 500-5K employees, in-house legal
 - Avg 2,400 contracts/yr reviewed
-- Tool saves $22/contract in labor + error reduction
-- WTP survey (n=120): median $45K/yr
-- TAM = 38K x $45K = $1.71B
+- Tool saves €22/contract in labor + error reduction
+- WTP survey (n=120): median €45K/yr
+- TAM = 38K x €45K = €1.71B
 
-Reconciliation: Top-down ($612M) captures current AI market only;
-bottom-up ($1.71B) includes manual-to-AI conversion. True TAM likely
-$800M-$1.2B (some firms won't adopt AI for legal due to risk aversion).
+Reconciliation: Top-down (€612M) captures current AI market only;
+bottom-up (€1.71B) includes manual-to-AI conversion. True TAM likely
+€800M-€1.2B (some firms won't adopt AI for legal due to risk aversion).
 
-SAM: $1.0B x 85% (English only) x 60% (commercial, not regulatory/IP)
+SAM: €1.0B x 85% (English only) x 60% (commercial, not regulatory/IP)
      x 70% (mid-market, not enterprise needing custom integration)
-     = $357M
+     = €357M
 
 SOM (Year 3):
 - 45 current customers (0.12% of addressable)
 - Win rate: 28% on qualified opps
 - Sales capacity: 12 reps x 4 deals/quarter = 192 deals/yr
-- Avg ACV: $52K (growing 15% annually)
-- Year 3 SOM: ~$28-35M (pipeline model)
+- Avg ACV: €52K (growing 15% annually)
+- Year 3 SOM: ~€28-35M (pipeline model)
 - Implies 8-10% of SAM, consistent with comparable ContractPodAI
-  at ~$30M ARR at year 4
+  at ~€30M ARR at year 4
 ```
 
 **Bad:**
 ```
-TAM: The global legal services market is $1 trillion.
-SAM: The US portion is $400 billion.
-SOM: If we capture just 0.1%, that's $400 million.
+TAM: The global legal services market is €1 trillion.
+SAM: The European portion is €400 billion.
+SOM: If we capture just 0.1%, that's €400 million.
 This is a massive opportunity.
 ```
 
@@ -407,7 +407,7 @@ fallacy with no bottoms-up justification. The numbers are meaningless.
 
 ### Common Mistakes
 
-1. **The "trillion-dollar market" fallacy.** TAM as the broadest possible category.
+1. **The "trillion-euro market" fallacy.** TAM as the broadest possible category.
    If you build a niche SaaS tool, your TAM is not "the global software market."
 
 2. **The "1% fallacy" for SOM.** Sounds modest but skips the entire question of *how*
@@ -476,8 +476,8 @@ model is fundamentally about network effects not captured in per-customer metric
    Fully-loaded means: all ad spend, sales team comp (salary + commission + benefits),
    marketing team comp, CRM/automation tools, content creation, events, agencies.
    **Do NOT include** product/engineering or customer success costs.
-   **Segment by channel** — blended CAC hides that organic is $200 and outbound is
-   $5,000. The marginal channel (the one you scale) is always the expensive one.
+   **Segment by channel** — blended CAC hides that organic is €200 and outbound is
+   €5,000. The marginal channel (the one you scale) is always the expensive one.
 
 2. **Calculate LTV.**
    - **SaaS (simple):**
@@ -522,36 +522,36 @@ model is fundamentally about network effects not captured in per-customer metric
 SaaS PM Tool, Series B
 
 BLENDED:
-  CAC: $1,840 (fully loaded: $720 ad + $680 sales comp + $440 overhead)
-  LTV: $6,720 (ARPA $280/mo x 72% GM / 3.0% monthly churn)
+  CAC: €1,840 (fully loaded: €720 ad + €680 sales comp + €440 overhead)
+  LTV: €6,720 (ARPA €280/mo x 72% GM / 3.0% monthly churn)
   LTV:CAC: 3.65:1
   Payback: 9.1 months
 
 BY CHANNEL:
                     CAC      LTV     LTV:CAC   Payback    Mix
-  Organic/SEO      $420    $7,800    18.6:1     2.1 mo    22%
-  Paid Search     $1,950   $5,200     2.7:1     9.7 mo    35%
-  Outbound Sales  $3,400   $9,100     2.7:1    16.9 mo    28%
-  Referral         $280    $8,200    29.3:1     1.4 mo    15%
+  Organic/SEO      €420    €7,800    18.6:1     2.1 mo    22%
+  Paid Search     €1,950   €5,200     2.7:1     9.7 mo    35%
+  Outbound Sales  €3,400   €9,100     2.7:1    16.9 mo    28%
+  Referral         €280    €8,200    29.3:1     1.4 mo    15%
 
 KEY FINDINGS:
 1. Blended 3.65 looks healthy, but paid search (35% of volume) is 2.7:1.
    Scaling paid further will deteriorate the blend.
-2. Outbound has same ratio as paid but higher LTV ($9,100) — enterprise
+2. Outbound has same ratio as paid but higher LTV (€9,100) — enterprise
    accounts worth the long payback IF cash runway supports it.
 3. Organic + referral (37% of mix) at 18-29x — investing in SEO and
    referral has 5-10x better economics than scaling paid.
 4. Q4 cohort: 4.2% monthly churn vs 2.8% for Q2 cohort. If this
-   persists, LTV drops to $4,800, collapsing blended ratio to 2.6:1.
+   persists, LTV drops to €4,800, collapsing blended ratio to 2.6:1.
 
-RECOMMENDATION: Shift $40K/mo from paid search to SEO content + referral
+RECOMMENDATION: Shift €40K/mo from paid search to SEO content + referral
 incentives. Investigate Q4 cohort churn (onboarding? different profile?).
 ```
 
 **Bad:**
 ```
-CAC: $500 (ad spend / signups)
-LTV: $10,000 (revenue per customer over 3 years)
+CAC: €500 (ad spend / signups)
+LTV: €10,000 (revenue per customer over 3 years)
 LTV:CAC = 20:1
 We have amazing unit economics!
 ```
@@ -572,12 +572,12 @@ no payback period. The "20:1" is a fantasy built on incomplete inputs.
    you model 36-month retention. Use conservative assumptions or capped LTV
    ("LTV over 24 months").
 
-4. **Ignoring channel-level segmentation.** Blended CAC averages organic ($200) with
-   outbound ($5,000). Blend looks fine, but the marginal channel you scale is the
+4. **Ignoring channel-level segmentation.** Blended CAC averages organic (€200) with
+   outbound (€5,000). Blend looks fine, but the marginal channel you scale is the
    expensive one. *Marginal* LTV:CAC determines scaling profitability.
 
-5. **Ignoring time value of money.** $6,000 LTV over 5 years at 10% discount rate is
-   ~$4,500 in today's dollars. Matters for capital-intensive businesses.
+5. **Ignoring time value of money.** €6,000 LTV over 5 years at 10% discount rate is
+   ~€4,500 in today's euros. Matters for capital-intensive businesses.
 
 ### When It Breaks Down
 
@@ -595,7 +595,7 @@ no payback period. The "20:1" is a fantasy built on incomplete inputs.
 
 - **Unit Economics + Revenue Tree:** Revenue tree shows where growth comes from;
   unit economics shows whether each vector is profitable. Together: "Where should
-  we invest the next dollar?"
+  we invest the next euro?"
 - **Unit Economics + TAM/SAM/SOM:** TAM sizes the market; unit economics determines
   profitability of capture. Huge TAM + negative economics = trap.
 - **Unit Economics + Profit Tree:** Profit tree operates at company level; unit
@@ -659,48 +659,48 @@ need to compare multiple entities side-by-side (grouped bar chart is better).
 6. **Add subtotals at logical breaks.** After all revenue drivers, after all cost
    drivers. Prevents audience losing track of cumulative effect.
 
-7. **Annotate key drivers.** "Volume -$3.2M (lost Walmart contract)" is far more
-   useful than a bare "-$3.2M" bar.
+7. **Annotate key drivers.** "Volume -€3.2M (lost Walmart contract)" is far more
+   useful than a bare "-€3.2M" bar.
 
-8. **Add a "so what?" statement.** One sentence: "Revenue grew $8M, driven by the new
-   enterprise tier (+$5.2M), partially offset by SMB churn (-$2.1M)."
+8. **Add a "so what?" statement.** One sentence: "Revenue grew €8M, driven by the new
+   enterprise tier (+€5.2M), partially offset by SMB churn (-€2.1M)."
 
 ### Good vs Bad Output
 
 **Good:**
 ```
-FY2025 → FY2026 EBITDA Bridge ($M)
+FY2025 → FY2026 EBITDA Bridge (€M)
 
-FY2025 EBITDA                                        $42.0M
+FY2025 EBITDA                                        €42.0M
 
-Volume growth          +$8.2M   (new enterprise accounts)
-Price increases        +$3.8M   (avg 6% across products)
-Mix shift              -$2.1M   (more SMB, lower margin)
+Volume growth          +€8.2M   (new enterprise accounts)
+Price increases        +€3.8M   (avg 6% across products)
+Mix shift              -€2.1M   (more SMB, lower margin)
                        ─────────
-Revenue impact         +$9.9M   SUBTOTAL
+Revenue impact         +€9.9M   SUBTOTAL
 
-Raw material inflation -$5.4M   (steel +18% YoY)
-Labor cost increase    -$2.8M   (wage inflation + new hires)
-Operational efficiency +$3.1M   (automation project savings)
-SG&A reduction         +$1.5M   (office consolidation)
+Raw material inflation -€5.4M   (steel +18% YoY)
+Labor cost increase    -€2.8M   (wage inflation + new hires)
+Operational efficiency +€3.1M   (automation project savings)
+SG&A reduction         +€1.5M   (office consolidation)
                        ─────────
-Cost impact            -$3.6M   SUBTOTAL
+Cost impact            -€3.6M   SUBTOTAL
 
-One-time items         -$1.2M   (restructuring charge)
+One-time items         -€1.2M   (restructuring charge)
 
-FY2026 EBITDA                                        $47.1M
+FY2026 EBITDA                                        €47.1M
 
-TAKEAWAY: EBITDA grew $5.1M (+12%), driven by volume and pricing
-(+$12.0M), partially offset by commodity inflation (-$5.4M).
-Automation savings ($3.1M) are the standout operational win —
+TAKEAWAY: EBITDA grew €5.1M (+12%), driven by volume and pricing
+(+€12.0M), partially offset by commodity inflation (-€5.4M).
+Automation savings (€3.1M) are the standout operational win —
 expanding this program is highest-ROI for FY2027.
 ```
 
 **Bad:**
 ```
-2025: $42M
-2026: $47M
-Change: +$5M
+2025: €42M
+2026: €47M
+Change: +€5M
 Factors: revenue up, costs up, one-time charge.
 ```
 
@@ -721,13 +721,13 @@ sequencing, no "so what?" This is data description, not analysis.
 4. **Misleading sequencing.** Showing gains before losses tells a "growth" story;
    losses first tells a "pressure" story. Be intentional and honest.
 
-5. **No annotations on key drivers.** "Volume: -$3.2M" raises "*why?*" If you know,
+5. **No annotations on key drivers.** "Volume: -€3.2M" raises "*why?*" If you know,
    annotate. If you do not, flag it as "requires investigation."
 
 ### When It Breaks Down
 
-- **Hiding volatility in net figures.** Revenue that swung $10M → $15M → $11M shows
-  as a modest "+$1M" bar. The waterfall makes a wild ride look calm.
+- **Hiding volatility in net figures.** Revenue that swung €10M → €15M → €11M shows
+  as a modest "+€1M" bar. The waterfall makes a wild ride look calm.
 - **False precision in driver isolation.** When volume and price interact, separating
   their impacts requires assumptions. Different attribution methods give different
   bar sizes for the same data.
@@ -746,7 +746,7 @@ sequencing, no "so what?" This is data description, not analysis.
 - **Waterfall + TAM/SAM/SOM:** "Market opportunity waterfall" showing TAM narrowing to
   SAM to SOM through each filter.
 - **Waterfall + Pre-Mortem:** "Downside waterfall" showing profit if risks materialize:
-  "Base $50M → supplier +20% (-$4M) → key customer lost (-$8M) → worst case $38M."
+  "Base €50M → supplier +20% (-€4M) → key customer lost (-€8M) → worst case €38M."
 
 ---
 

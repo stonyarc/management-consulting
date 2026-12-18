@@ -10,8 +10,8 @@
 
 *Provisional assumptions [A] (correct any that are wrong and I'll restructure):*
 - Decision-maker: CEO
-- Success metric: $5M ARR from mid-market within 18 months
-- Scope: moving upmarket from current SMB base ($15K ACV → $50–200K ACV); budget envelope ~5–8 hires
+- Success metric: €5M ARR from mid-market within 18 months
+- Scope: moving upmarket from current SMB base (€15K ACV → €50–200K ACV); budget envelope ~5–8 hires
 
 Proceeding on these.
 
@@ -50,7 +50,7 @@ Proceeding on these.
 
 | # | Hypothesis | Kill test | Priority |
 |---|-----------|-----------|----------|
-| H1 | Mid-market TAM is >$500M and growing >15%/yr | Industry report or bottom-up sizing shows <$200M | High |
+| H1 | Mid-market TAM is >€500M and growing >15%/yr | Industry report or bottom-up sizing shows <€200M | High |
 | H2 | Our product covers 70%+ of mid-market requirements today | Customer interviews reveal 3+ must-have features we lack | **Highest** |
 | H3 | Mid-market LTV/CAC > 3x with 18-month payback | Financial model shows payback >24 months | High |
 | H4 | We can hire 3 enterprise AEs within 6 months | Recruiting pipeline has <10 qualified candidates | Medium |
@@ -66,27 +66,27 @@ Lead with H2 — if the product doesn't fit, nothing else matters.
 - [A] 70% of mid-market buyers would accept RBAC in v2 if SSO + audit ship in v1. **Confidence: 55%** — biggest unknown.
 
 **H1 — Market size**
-- [F] Gartner sizes our category at $12B total, with mid-market representing ~30% = $3.6B. *(Gartner 2025 Market Guide)*
-- [E] At 0.15% penetration (conservative for a challenger), achievable market = $5.4M ARR. Aligns with the $5M target. *(TAM × penetration benchmark)*
+- [F] Gartner sizes our category at €12B total, with mid-market representing ~30% = €3.6B. *(Gartner 2025 Market Guide)*
+- [E] At 0.15% penetration (conservative for a challenger), achievable market = €5.4M ARR. Aligns with the €5M target. *(TAM × penetration benchmark)*
 - [F] Category growing 22% YoY overall; mid-market segment growing 28%. *(same Gartner report)*
 
 **H3 — Unit economics**
-- [F] Current SMB metrics: ACV $15K, CAC $8K, gross margin 78%, logo churn 18%/yr. *(finance team)*
-- [E] Mid-market ACV of $80K (midpoint) with estimated CAC of $40K (2 AE touches + SE + 90-day cycle) yields LTV/CAC of ~4.2x assuming 10% logo churn.
+- [F] Current SMB metrics: ACV €15K, CAC €8K, gross margin 78%, logo churn 18%/yr. *(finance team)*
+- [E] Mid-market ACV of €80K (midpoint) with estimated CAC of €40K (2 AE touches + SE + 90-day cycle) yields LTV/CAC of ~4.2x assuming 10% logo churn.
 - [A] 10% logo churn is achievable if we staff dedicated CSMs (1:15 ratio). **Confidence: 65%.**
 
 **H4 — Talent**
-- [F] Current sales team: 12 SMB AEs, avg deal size $15K, 30-day cycle. Zero enterprise experience on the team. *(VP Sales)*
+- [F] Current sales team: 12 SMB AEs, avg deal size €15K, 30-day cycle. Zero enterprise experience on the team. *(VP Sales)*
 - [A] We need 3 net-new AEs with enterprise backgrounds, not promoted SMB reps. Hiring timeline: 3–4 months. **Confidence: 70%.**
 
 ### Step 5: Synthesize (Pyramid Principle)
 
-**BOTTOM LINE:** Yes, expand into mid-market — but sequence it as a gated $400K pilot tied to product gates, not a big-bang launch.
+**BOTTOM LINE:** Yes, expand into mid-market — but sequence it as a gated €400K pilot tied to product gates, not a big-bang launch.
 
 **SUPPORTING ARGUMENTS:**
-1. **Market is there and growing** — $3.6B mid-market TAM growing 28% YoY; $5M ARR requires only 0.15% penetration. *[F, Gartner 2025]*
+1. **Market is there and growing** — €3.6B mid-market TAM growing 28% YoY; €5M ARR requires only 0.15% penetration. *[F, Gartner 2025]*
 2. **Product gap is closable** — SSO + audit logs (6 months) unlock 70% of buyers; RBAC (4–6 months more) unlocks the rest. *[I, derived from CRM loss-reason analysis n=23]*
-3. **Economics work at mid-market ACV** — LTV/CAC ~4.2x at $80K ACV vs SMB's 3.1x today. *[E, 65% confidence on 10% churn assumption]*
+3. **Economics work at mid-market ACV** — LTV/CAC ~4.2x at €80K ACV vs SMB's 3.1x today. *[E, 65% confidence on 10% churn assumption]*
 4. **Execution requires new muscle, not promotion** — enterprise AEs and dedicated CSMs are a hiring exercise *and* a culture shift. *[A, 70% confidence]*
 
 **RISKS:**
@@ -97,12 +97,12 @@ Lead with H2 — if the product doesn't fit, nothing else matters.
 **KILL CONDITIONS:**
 1. **3+ must-have features missing** — if design-partner interviews surface a fourth blocker beyond SSO/audit/RBAC, recommendation flips to "delay 12 months and rebuild platform first."
 2. **Enterprise AE pipeline <10 qualified candidates by week 8** — if we can't hire the muscle, the rest doesn't matter; flips to "delay" or "acquihire."
-3. **Mid-market churn >15% in pilot cohort** — kills the $80K-ACV economics; flips to "stay SMB and raise prices."
+3. **Mid-market churn >15% in pilot cohort** — kills the €80K-ACV economics; flips to "stay SMB and raise prices."
 
 **NEXT ACTIONS:**
 1. **VP Product** — commission RBAC scoping study, deliver go/no-go in 2 weeks; success metric: scoping doc + eng cost estimate signed by CTO.
 2. **VP Sales** — begin recruiting 3 enterprise AEs immediately; first hire in 8 weeks; success metric: 1 signed offer.
-3. **CEO** — approve $400K bridge budget for mid-market pilot (3 AEs + 1 SE + SSO/audit eng sprint); success metric: budget allocated by end of week 1.
+3. **CEO** — approve €400K bridge budget for mid-market pilot (3 AEs + 1 SE + SSO/audit eng sprint); success metric: budget allocated by end of week 1.
 4. **VP Product + CEO** — run 5 mid-market design-partner conversations weeks 1–4; success metric: validated answer on whether RBAC must ship in v1.
 
 **OPEN QUESTIONS:**
@@ -112,6 +112,6 @@ Lead with H2 — if the product doesn't fit, nothing else matters.
 
 ### Step 5b: Devil's Advocate
 
-**Strongest counter-argument:** "You're a $15K-ACV company trying to sell $80K deals. That's not a segment expansion — it's a different business. Sales motion, support model, product architecture, and culture all need to change. History says most SMB companies that try to move upmarket end up stuck in the middle: too expensive for SMB, too immature for mid-market."
+**Strongest counter-argument:** "You're a €15K-ACV company trying to sell €80K deals. That's not a segment expansion — it's a different business. Sales motion, support model, product architecture, and culture all need to change. History says most SMB companies that try to move upmarket end up stuck in the middle: too expensive for SMB, too immature for mid-market."
 
-**Why the recommendation still holds:** the counter-argument is exactly why this is a gated pilot, not a full pivot. The $400K bridge buys 6 months of signal across the three kill conditions above. The asymmetry favors trying: upside is $5M+ ARR at materially better unit economics; downside is one quarter of burn on a falsified experiment with three pre-committed kill points.
+**Why the recommendation still holds:** the counter-argument is exactly why this is a gated pilot, not a full pivot. The €400K bridge buys 6 months of signal across the three kill conditions above. The asymmetry favors trying: upside is €5M+ ARR at materially better unit economics; downside is one quarter of burn on a falsified experiment with three pre-committed kill points.

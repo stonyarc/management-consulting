@@ -16,7 +16,7 @@ If the user hasn't specified, state assumptions upfront and proceed. Do NOT stal
 4. **What's the fallback?** If we don't enter, what happens? (This defines the counterfactual.)
 5. **Who decides?** CEO, board, business unit head -- and what's their decision criteria?
 
-If 3+ are missing, name plausible defaults (e.g., "[A] Assuming $5–10M investment envelope, 24-month payback target, CEO+board approval") and continue.
+If 3+ are missing, name plausible defaults (e.g., "[A] Assuming €5–10M investment envelope, 24-month payback target, CEO+board approval") and continue.
 
 ## Required frameworks
 

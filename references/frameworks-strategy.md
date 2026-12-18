@@ -11,7 +11,7 @@ When you need to assess whether an industry (or segment within it) is structural
 
 ### Step-by-step workflow
 
-1. **Define the industry boundary precisely.** "US mid-market payroll software" is usable; "HR tech" is not. Too broad and you average away insight; too narrow and you miss adjacent threats. The test: do the firms in your boundary face the same five forces?
+1. **Define the industry boundary precisely.** "European mid-market payroll software" is usable; "HR tech" is not. Too broad and you average away insight; too narrow and you miss adjacent threats. The test: do the firms in your boundary face the same five forces?
 
 2. **Assemble a cross-functional team.** Best analyses include people from Sales (buyer dynamics), Procurement (supplier dynamics), Product (substitutes), and Strategy (new entrants, rivalry). Solo analysis from a strategy deck is inferior.
 
@@ -30,7 +30,7 @@ When you need to assess whether an industry (or segment within it) is structural
 
 5. **Identify the 1-2 dominant forces.** Not all forces matter equally. Spending equal time on all five produces flat, uninformative analysis. Find the binding constraint on profitability.
 
-6. **Quantify where possible.** Market share concentration (HHI or CR4), gross margin pressure, customer churn, CAC, switching costs in dollar terms, input concentration ratios.
+6. **Quantify where possible.** Market share concentration (HHI or CR4), gross margin pressure, customer churn, CAC, switching costs in euro terms, input concentration ratios.
 
 7. **Synthesize force interaction.** High buyer power plus low switching costs compresses margins faster than either alone. The insight comes from how forces compound.
 
@@ -40,7 +40,7 @@ When you need to assess whether an industry (or segment within it) is structural
 
 **Bad:** "Competition is intense and customers have choices, so the company should innovate and improve marketing."
 
-**Good:** "In US domestic short-haul airlines, competitive rivalry is the dominant force. The top 4 carriers control 80% of capacity, but undifferentiated products and high fixed costs (aircraft leases, gate fees) trigger destructive fare wars on overlapping routes -- Southwest's entry into a route typically drops fares 30-40% within 6 months. Buyer power is structurally rising as fare aggregators (Google Flights, Kayak) make price comparison frictionless and switching costs are near-zero for leisure travelers. The strategic implication: compete on route-network density and loyalty lock-in (high-frequency business routes), not on fare -- every carrier that competed on price alone (People Express, ValueJet) was eventually absorbed or went bankrupt."
+**Good:** "In European domestic short-haul airlines, competitive rivalry is the dominant force. The top 4 carriers control 80% of capacity, but undifferentiated products and high fixed costs (aircraft leases, gate fees) trigger destructive fare wars on overlapping routes -- Southwest's entry into a route typically drops fares 30-40% within 6 months. Buyer power is structurally rising as fare aggregators (Google Flights, Kayak) make price comparison frictionless and switching costs are near-zero for leisure travelers. The strategic implication: compete on route-network density and loyalty lock-in (high-frequency business routes), not on fare -- every carrier that competed on price alone (People Express, ValueJet) was eventually absorbed or went bankrupt."
 
 ### Common mistakes
 
@@ -87,7 +87,7 @@ When you need to understand where value is created, where cost accumulates, and 
 
 3. **Break broad functions into real work.** "Operations" should become steps like sourcing, scheduling, assembly, QA, fulfillment, claims handling, or customer onboarding. Stopping at functional boxes is the most common failure.
 
-4. **Assign costs to each activity.** Use activity-based costing where possible. What percentage of total cost does each activity represent? Without dollar figures, you are guessing -- a Value Chain without cost data is just a process diagram with labels.
+4. **Assign costs to each activity.** Use activity-based costing where possible. What percentage of total cost does each activity represent? Without euro figures, you are guessing -- a Value Chain without cost data is just a process diagram with labels.
 
 5. **Identify value drivers per activity.** For each activity, ask: what does the customer actually care about here? Where does quality, speed, customization, or reliability matter most?
 
@@ -101,11 +101,11 @@ When you need to understand where value is created, where cost accumulates, and 
 
 **Bad:** "The company should optimize operations, improve marketing, and use technology to reduce costs."
 
-**Good:** "Inbound logistics consumes 18% of COGS versus industry average of 12% -- root cause is fragmented supplier base (47 suppliers vs. competitor A's 12). Consolidating to 15 suppliers and implementing VMI would save $4.2M/year. However, this creates a linkage risk: current operations flexibility depends on supplier diversity for custom components. Recommendation: consolidate commodity inputs (80% of volume) while maintaining diverse sourcing for 6 specialty components. Net savings: $3.1M with no operations impact."
+**Good:** "Inbound logistics consumes 18% of COGS versus industry average of 12% -- root cause is fragmented supplier base (47 suppliers vs. competitor A's 12). Consolidating to 15 suppliers and implementing VMI would save €4.2M/year. However, this creates a linkage risk: current operations flexibility depends on supplier diversity for custom components. Recommendation: consolidate commodity inputs (80% of volume) while maintaining diverse sourcing for 6 specialty components. Net savings: €3.1M with no operations impact."
 
 ### Common mistakes
 
-1. **Doing it without cost data.** A Value Chain analysis without activity-level cost allocation is just a process diagram with labels. You need actual dollar figures or percentages per activity.
+1. **Doing it without cost data.** A Value Chain analysis without activity-level cost allocation is just a process diagram with labels. You need actual euro figures or percentages per activity.
 
 2. **Ignoring linkages.** Optimizing one activity in isolation often degrades another. The classic: cutting procurement costs by choosing cheaper materials increases defect rates in operations and warranty claims in service.
 
@@ -224,7 +224,7 @@ When you need to determine which of your internal resources and capabilities act
 
 **Bad:** "Our people and brand are our biggest strengths and give us a competitive advantage."
 
-**Good:** "Proprietary recommendation algorithm (trained on 14 years of behavioral data from 230M users): Valuable (drives 80% of content discovery, reducing churn by 23% vs. non-personalized), Rare (only 2 competitors have comparable data depth; new entrants need 5+ years to accumulate), Inimitable (causal ambiguity with 1,200 interacting features, path-dependent training data, $200M cumulative R&D), Organized (dedicated ML org of 300 engineers, A/B testing infrastructure, rapid deployment pipeline) -- Sustained Competitive Advantage. Original content library ($17B invested): Valuable (exclusive titles drive 45% of new sign-ups), Partially Rare (competitors now invest $10-20B/year), Not Inimitable (any well-capitalized competitor can commission similar content; hits are unpredictable), Organized -- Temporary Advantage, eroding as competitors match spend. Protect by leveraging recommendation engine to maximize content ROI."
+**Good:** "Proprietary recommendation algorithm (trained on 14 years of behavioral data from 230M users): Valuable (drives 80% of content discovery, reducing churn by 23% vs. non-personalized), Rare (only 2 competitors have comparable data depth; new entrants need 5+ years to accumulate), Inimitable (causal ambiguity with 1,200 interacting features, path-dependent training data, €200M cumulative R&D), Organized (dedicated ML org of 300 engineers, A/B testing infrastructure, rapid deployment pipeline) -- Sustained Competitive Advantage. Original content library (€17B invested): Valuable (exclusive titles drive 45% of new sign-ups), Partially Rare (competitors now invest €10-20B/year), Not Inimitable (any well-capitalized competitor can commission similar content; hits are unpredictable), Organized -- Temporary Advantage, eroding as competitors match spend. Protect by leveraging recommendation engine to maximize content ROI."
 
 ### Common mistakes
 
@@ -283,7 +283,7 @@ When you need to balance short-term earnings with long-term growth bets. Diagnos
 
 **Bad:** "The company should focus on short term and long term growth at the same time."
 
-**Good:** "H1 ($3.2B, 78% of revenue): Enterprise CRM platform -- 92% renewal rate, but growth slowing to 4% as market saturates. Extracting $380M free cash flow annually to fund H2/H3. H2 ($420M, 10%): AI-powered sales analytics -- growing 65% YoY, CAC payback at 14 months (target: 12). Needs $120M investment this year to reach profitability by Q3 2027. Graduation criteria: positive unit economics for 2 consecutive quarters. H3 ($48M, 1.2%): Three bets -- (a) Autonomous deal negotiation agent ($18M, 2 enterprise pilots), (b) Vertical CRM for healthcare ($22M, FDA pre-submission), (c) Developer platform ($8M, alpha). Each capped at $30M before requiring H2 graduation or kill decision. Resource allocation shift: moving from 92/6/2 to 78/15/7 over 18 months by redeploying 40 engineers from H1 feature maintenance to H2/H3."
+**Good:** "H1 (€3.2B, 78% of revenue): Enterprise CRM platform -- 92% renewal rate, but growth slowing to 4% as market saturates. Extracting €380M free cash flow annually to fund H2/H3. H2 (€420M, 10%): AI-powered sales analytics -- growing 65% YoY, CAC payback at 14 months (target: 12). Needs €120M investment this year to reach profitability by Q3 2027. Graduation criteria: positive unit economics for 2 consecutive quarters. H3 (€48M, 1.2%): Three bets -- (a) Autonomous deal negotiation agent (€18M, 2 enterprise pilots), (b) Vertical CRM for healthcare (€22M, FDA pre-submission), (c) Developer platform (€8M, alpha). Each capped at €30M before requiring H2 graduation or kill decision. Resource allocation shift: moving from 92/6/2 to 78/15/7 over 18 months by redeploying 40 engineers from H1 feature maintenance to H2/H3."
 
 ### Common mistakes
 
@@ -344,7 +344,7 @@ When you need to evaluate and compare growth options. Forces clarity on whether 
 
 **Bad:** "We should grow through new products and new markets."
 
-**Good:** "Market Penetration (priority, 75% resources): Our B2B SaaS has 12% market share in mid-market (100-500 employees). Competitor X just lost their VP of Sales -- window to hire their top 3 reps and target their install base of 2,400 accounts. Target: 18% share in 18 months. Investment: $4.2M. Market Development (secondary, 20%): Product has 0% presence in DACH despite 3 inbound requests/week from German mid-market. Hire DACH country manager, localize product (4 months), partner with 2 local resellers. Target: 200 DACH customers in 12 months. Diversification (parked): Enterprise segment (>5,000 employees) requires fundamentally different architecture and sales motion. Not pursuing now -- would require $15M+ with 24+ month payback. Revisit Q3 2027 after DACH proves out."
+**Good:** "Market Penetration (priority, 75% resources): Our B2B SaaS has 12% market share in mid-market (100-500 employees). Competitor X just lost their VP of Sales -- window to hire their top 3 reps and target their install base of 2,400 accounts. Target: 18% share in 18 months. Investment: €4.2M. Market Development (secondary, 20%): Product has 0% presence in DACH despite 3 inbound requests/week from German mid-market. Hire DACH country manager, localize product (4 months), partner with 2 local resellers. Target: 200 DACH customers in 12 months. Diversification (parked): Enterprise segment (>5,000 employees) requires fundamentally different architecture and sales motion. Not pursuing now -- would require €15M+ with 24+ month payback. Revisit Q3 2027 after DACH proves out."
 
 ### Common mistakes
 
@@ -406,7 +406,7 @@ When you need to evaluate a multi-business portfolio and make capital allocation
 
 **Bad:** "Cash Cows are good, Dogs are bad, so we should invest in Stars and exit Dogs."
 
-**Good:** "The portfolio is dangerously unbalanced: 62% of revenue from two Cash Cows (legacy on-premise ERP and payroll processing), both in markets growing <2%. Only one Star (cloud HCM platform, 14% share vs. Workday's 28%, market growing 22% YoY) consuming $180M/year against Cash Cow free cash flow of only $210M. Question Mark: AI recruiting tool -- market growing 45%, but <2% share and 11 funded competitors. Decision: increase cloud HCM investment to $240M (reduce Cash Cow dividend by $30M, defer on-premise feature requests) to close the Workday gap while market still grows. Kill the AI recruiting tool -- insufficient differentiation, too many funded competitors, and funding it would starve the Star. Redeploy the 40-person AI recruiting team to cloud HCM."
+**Good:** "The portfolio is dangerously unbalanced: 62% of revenue from two Cash Cows (legacy on-premise ERP and payroll processing), both in markets growing <2%. Only one Star (cloud HCM platform, 14% share vs. Workday's 28%, market growing 22% YoY) consuming €180M/year against Cash Cow free cash flow of only €210M. Question Mark: AI recruiting tool -- market growing 45%, but <2% share and 11 funded competitors. Decision: increase cloud HCM investment to €240M (reduce Cash Cow dividend by €30M, defer on-premise feature requests) to close the Workday gap while market still grows. Kill the AI recruiting tool -- insufficient differentiation, too many funded competitors, and funding it would starve the Star. Redeploy the 40-person AI recruiting team to cloud HCM."
 
 ### Common mistakes
 
@@ -541,11 +541,11 @@ When competition in your industry has become a zero-sum fight over the same cust
 
 **Bad:** "We should create uncontested market space by innovating and being different."
 
-**Good (the [yellow tail] wine example):** "Eliminate: wine complexity and jargon, aging qualities, prestige advertising. Reduce: wine range (2 wines only: Chardonnay and Shiraz), vineyard prestige, wine critics' scores. Raise: retail store involvement, price just above budget ($6.99 vs. $4.99 budget, below $10+ premium). Create: easy drinking (sweet, fruity, approachable), easy selection (simplified label, reduced choice anxiety), fun identity (kangaroo logo, non-intimidating brand). Target noncustomers: beer and cocktail drinkers who found wine intimidating and hard to choose. E/R savings from eliminating oak aging, vineyard premiums, and prestige advertising funded mass retail distribution. Result: fastest-growing wine brand in US history within 2 years."
+**Good (the [yellow tail] wine example):** "Eliminate: wine complexity and jargon, aging qualities, prestige advertising. Reduce: wine range (2 wines only: Chardonnay and Shiraz), vineyard prestige, wine critics' scores. Raise: retail store involvement, price just above budget (€6.99 vs. €4.99 budget, below €10+ premium). Create: easy drinking (sweet, fruity, approachable), easy selection (simplified label, reduced choice anxiety), fun identity (kangaroo logo, non-intimidating brand). Target noncustomers: beer and cocktail drinkers who found wine intimidating and hard to choose. E/R savings from eliminating oak aging, vineyard premiums, and prestige advertising funded mass retail distribution. Result: fastest-growing wine brand in European history within 2 years."
 
 ### Common mistakes
 
-1. **Treating ERRC as a branding exercise.** Teams fill the grid with marketing language but don't change the operating model or cost structure. ERRC must translate to actual budget reallocation: dollars saved from E/R must fund R/C.
+1. **Treating ERRC as a branding exercise.** Teams fill the grid with marketing language but don't change the operating model or cost structure. ERRC must translate to actual budget reallocation: euros saved from E/R must fund R/C.
 
 2. **Only Raising and Creating.** Adding features and quality without eliminating or reducing anything just increases cost. The discipline is in what you cut.
 
@@ -691,7 +691,7 @@ This is forecasting with a low/medium/high wrapper, not scenario planning. One f
 Axis 1: Speed of energy transition (Gradual <-> Accelerated mandate)
 Axis 2: European geopolitical posture (Fragmented/national <-> Integrated/unified)
 
-Scenario A -- 'Green Fortress' (Accelerated + Integrated): EU mandates net-zero by 2035, coordinated industrial policy, carbon border tax >$100/ton isolates EU market. Implication: massive renewables investment, only pan-European scale companies survive. Signpost: carbon border tax >$100/ton by 2028.
+Scenario A -- 'Green Fortress' (Accelerated + Integrated): EU mandates net-zero by 2035, coordinated industrial policy, carbon border tax >€100/ton isolates EU market. Implication: massive renewables investment, only pan-European scale companies survive. Signpost: carbon border tax >€100/ton by 2028.
 
 Scenario B -- 'National Champions' (Accelerated + Fragmented): Transition accelerates but each country goes alone. Germany bets hydrogen, France nuclear, Spain solar. 27 micro-markets. Implication: country-by-country strategy, flexible asset mix, avoid pan-European infrastructure bets. Signpost: failure of 2+ major EU energy coordination initiatives by 2028.
 

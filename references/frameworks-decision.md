@@ -37,7 +37,7 @@ or involves fewer than 3 stakeholders.
    - **I (Input):** Subject-matter experts who provide data and constraints.
      Time-boxed contributions. No veto rights. Define "silence = no objection."
    - **A (Agree):** 2-3 people max with true veto authority on documented,
-     specific grounds ("violates SOC2," "exceeds $2M budget"). Not preference.
+     specific grounds ("violates SOC2," "exceeds €2M budget"). Not preference.
    - **D (Decide):** One person who makes the final call. Single D is the keystone.
    - **P (Perform):** Implementation owner. Plans, resources, delivers, reports outcomes.
 
@@ -69,13 +69,13 @@ Decision: Should we migrate the data platform from on-prem to AWS?
 
 R: VP Engineering (Sarah) — owns analysis, vendor comparison, cost model
 I: Security (compliance input), Finance (budget input), Ops (migration risk)
-A: CISO (vetoes if SOC2 gap > 6 months), CFO (vetoes if 3-year TCO > $2M)
+A: CISO (vetoes if SOC2 gap > 6 months), CFO (vetoes if 3-year TCO > €2M)
 D: CTO (final call)
 P: Platform team lead (executes migration)
 
 Timeline: I inputs due March 10, A sign-off by March 17, D decision by March 20.
 Rationale: expected payback in 11 months; main risk is onboarding friction.
-Assumptions: CAC under $900, support contacts under 0.6/account/month.
+Assumptions: CAC under €900, support contacts under 0.6/account/month.
 ```
 
 **Bad:**

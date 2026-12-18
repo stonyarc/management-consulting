@@ -41,12 +41,12 @@ Always prefer algebraic when an equation exists. Revenue = Price x Volume is ina
 
 **Good -- Revenue decomposition for a retail chain:**
 ```
-Total Revenue ($2.1B)
- +-- In-store sales ($1.5B) -- all POS transactions at physical locations
- +-- E-commerce sales ($480M) -- all website/app transactions
- +-- Wholesale/licensing ($120M) -- all B2B revenue
+Total Revenue (€2.1B)
+ +-- In-store sales (€1.5B) -- all POS transactions at physical locations
+ +-- E-commerce sales (€480M) -- all website/app transactions
+ +-- Wholesale/licensing (€120M) -- all B2B revenue
 ```
-ME: A transaction occurs in exactly one channel. CE: Every revenue dollar maps to one bucket.
+ME: A transaction occurs in exactly one channel. CE: Every revenue euro maps to one bucket.
 
 **Bad -- Same company:**
 ```
@@ -190,23 +190,23 @@ Critical prerequisite: a reasonable initial hypothesis. If you are entering a ne
 **Step 1 -- Define the problem as a question.** Same as Issue Tree.
 
 **Step 2 -- Form the initial hypothesis.** Informed by experience, analogies, initial data.
-Example: "Airline Inc. can achieve $400M in savings primarily through fleet optimization ($250M) and crew scheduling ($150M)."
+Example: "Airline Inc. can achieve €400M in savings primarily through fleet optimization (€250M) and crew scheduling (€150M)."
 
 **Step 3 -- Decompose: "What must be true?"** 3-5 conditions that must ALL hold.
 
 ```
-Hypothesis: Fleet + crew = $400M savings
- +-- Fleet optimization can yield >= $250M
- +-- Crew scheduling can yield >= $150M
+Hypothesis: Fleet + crew = €400M savings
+ +-- Fleet optimization can yield >= €250M
+ +-- Crew scheduling can yield >= €150M
  +-- Implementation is feasible within 2 years
 ```
 
 **Step 4 -- Continue decomposing each condition.**
 ```
-Fleet optimization >= $250M
+Fleet optimization >= €250M
  +-- Current fleet has >= 15% utilization inefficiency
- +-- Retiring older aircraft saves >= $100M/yr in maintenance
- +-- Route optimization from right-sizing saves >= $150M/yr
+ +-- Retiring older aircraft saves >= €100M/yr in maintenance
+ +-- Route optimization from right-sizing saves >= €150M/yr
 ```
 
 **Step 5 -- Design falsification tests.** Define what would PROVE IT WRONG before looking at data.
@@ -214,8 +214,8 @@ Fleet optimization >= $250M
 | Leaf hypothesis | Falsification test | Kill threshold |
 |----------------|-------------------|----------------|
 | Fleet >= 15% utilization gap | Block hours/aircraft vs. industry benchmark | Gap < 5% = branch dies |
-| Retiring planes saves >= $100M | Maintenance cost by aircraft age cohort | Delta < $60M = insufficient |
-| Crew scheduling >= $150M | Overtime + deadhead cost vs. optimal schedule | Gap < $80M = need alternate |
+| Retiring planes saves >= €100M | Maintenance cost by aircraft age cohort | Delta < €60M = insufficient |
+| Crew scheduling >= €150M | Overtime + deadhead cost vs. optimal schedule | Gap < €80M = need alternate |
 
 **Step 6 -- Test riskiest assumptions first.** Prioritize by: what collapses the entire hypothesis if false, AND what is cheapest to test.
 
@@ -248,7 +248,7 @@ Hypothesis: We need to sell more
 
 1. **Confirmation bias (#1 killer).** Define falsification tests BEFORE looking at data. Write: "I will abandon this if X."
 2. **Treating hypothesis as fact.** It is a working assumption, not a conclusion.
-3. **Poorly formed hypothesis.** "Things are bad because of competition" is not testable. "Revenue declined 12% because Competitor X captured $8M of mid-market" is.
+3. **Poorly formed hypothesis.** "Things are bad because of competition" is not testable. "Revenue declined 12% because Competitor X captured €8M of mid-market" is.
 4. **Testing easy branches first.** Prioritize by "what kills the hypothesis fastest?" not "what data do I have?"
 5. **Not pivoting when evidence demands it.** Sunk cost fallacy. Three falsified conditions = pivot.
 
@@ -357,14 +357,14 @@ The Pyramid is a COMMUNICATION tool, not a thinking tool. Think bottom-up, prese
 
 ### Step-by-Step Workflow
 
-**Step 1 -- Start with the answer (Governing Thought).** One sentence. "RetailCo should invest $5M in dynamic pricing to capture $40M in annual revenue upside."
+**Step 1 -- Start with the answer (Governing Thought).** One sentence. "RetailCo should invest €5M in dynamic pricing to capture €40M in annual revenue upside."
 
 **Step 2 -- 3-4 supporting arguments.** Each must directly support the conclusion. If interesting but irrelevant, cut it.
 ```
-Invest $5M for $40M upside
- +-- $40M left on the table due to static pricing (elasticity analysis: 12% uplift on top 200 SKUs)
+Invest €5M for €40M upside
+ +-- €40M left on the table due to static pricing (elasticity analysis: 12% uplift on top 200 SKUs)
  +-- Technology proven in comparable retailers (Competitor A: 9% lift Year 1)
- +-- $5M over 18 months, payback < 2 years (our pilot: 7% lift in 3 stores over 6 months)
+ +-- €5M over 18 months, payback < 2 years (our pilot: 7% lift in 3 stores over 6 months)
 ```
 
 **Step 3 -- Evidence under each argument.** Data, benchmarks, pilot results.
@@ -385,7 +385,7 @@ Invest $5M for $40M upside
 
 ### Good vs. Bad Output
 
-**Good:** "Consolidate from 3 DCs to 2, saving $12M/year. (1) Northeast DC at 40% capacity, below breakeven. (2) Consolidation feasible -- logistics sim shows < 0.5 day delivery impact. (3) Net $12M savings by Year 2 after closure costs."
+**Good:** "Consolidate from 3 DCs to 2, saving €12M/year. (1) Northeast DC at 40% capacity, below breakeven. (2) Consolidation feasible -- logistics sim shows < 0.5 day delivery impact. (3) Net €12M savings by Year 2 after closure costs."
 
 **Bad:** "We analyzed the Northeast DC. Built 2008. 200K sq ft. 40% utilization. Also analyzed Midwest at 75% and Southeast at 68%. Ran 47 scenarios... [three paragraphs later] ...therefore consolidate to 2." Recommendation buried. Executive loses patience.
 
@@ -448,12 +448,12 @@ Do NOT use for simple status updates, yes/no answers, or routine messages.
 > **S:** "Q3 target: 45 new enterprise accounts. 6 weeks left."
 > **C:** "18 closed, pipeline shows 22 at Stage 3+. Risk of missing by 15-20%."
 > **Q:** "What can we do in 6 weeks to close the gap?"
-> **A:** "(1) Accelerate 8 Stage 2 deals via exec-to-exec outreach. (2) Q3-only pricing incentive for deals > $100K. (3) Reassign 2 SDRs to pipeline acceleration."
+> **A:** "(1) Accelerate 8 Stage 2 deals via exec-to-exec outreach. (2) Q3-only pricing incentive for deals > €100K. (3) Reassign 2 SDRs to pipeline acceleration."
 
 ### Common Mistakes
 
 1. **Complication too vague or too grandiose.** "The world is changing" -- not a complication. "Climate change threatens all business" -- dwarfs any answer.
-2. **Scale mismatch.** $500M complication, $2M answer = credibility gap.
+2. **Scale mismatch.** €500M complication, €2M answer = credibility gap.
 3. **Situation too long or teaches new information.** Only shared context.
 4. **Skipping the Complication.** No tension = no urgency = "Why should I care?"
 5. **Forcing SCQA on everything.** Quick Slack messages do not need it.
