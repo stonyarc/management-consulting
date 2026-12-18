@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="assets/logo.png" alt="management-consulting" width="128">
-</p>
-
-# management-consulting — Strategy Skill for AI Coding Agents
+# management-consulting — Strategy Skill Agents
 
 Turn your AI agent into a structured thinking partner for strategy, decisions, and analysis. 42 frameworks with practitioner-grade depth — not textbook theory, but step-by-step workflows, real examples, common mistakes, and when each framework breaks down.
 
@@ -20,13 +16,7 @@ Asking an LLM to "act like a consultant" produces generic framework-salad. This 
 
 ## Install
 
-```bash
-# Claude Code
-cp -r management-consulting/ ~/.claude/skills/management-consulting/
-
-# Or use npx
-npx skills add gcamilo/management-consulting
-```
+Install using the Copilot Studio skills, Agent Builder in M365, Claude skills, etc.
 
 ## Usage
 
@@ -87,21 +77,21 @@ Every framework reference file includes (per framework):
 
 ### 42 frameworks across 7 categories
 
-> **[Visual Reference Guide](https://gcamilo.github.io/management-consulting/)** — interactive cards with diagrams, examples, step-by-step mechanics, and key questions for each framework.
+> **[Visual Reference Guide]** — interactive cards with diagrams, examples, step-by-step mechanics, and key questions for each framework.
 
-**[Strategy (11)](https://gcamilo.github.io/management-consulting/#strategy):** Five Forces, Value Chain, 7S, VRIO, 3 Horizons, Ansoff, Growth-Share Matrix, Nine-Box, Blue Ocean, Wardley Mapping, Scenario Planning
+**[Strategy (11)]:** Five Forces, Value Chain, 7S, VRIO, 3 Horizons, Ansoff, Growth-Share Matrix, Nine-Box, Blue Ocean, Wardley Mapping, Scenario Planning
 
-**[Problem Solving (6)](https://gcamilo.github.io/management-consulting/#problem-solving):** MECE, Issue Trees, Hypothesis Trees, 7-Step Problem Solving, Pyramid Principle, SCQA
+**[Problem Solving (6)]:** MECE, Issue Trees, Hypothesis Trees, 7-Step Problem Solving, Pyramid Principle, SCQA
 
-**[Decision Making (5)](https://gcamilo.github.io/management-consulting/#decision-making):** RAPID, Decision Matrix, Pre-Mortem, Second-Order Thinking, Inversion
+**[Decision Making (5)]:** RAPID, Decision Matrix, Pre-Mortem, Second-Order Thinking, Inversion
 
-**[Financial (5)](https://gcamilo.github.io/management-consulting/#financial):** Profit Tree, Revenue Tree, TAM/SAM/SOM, Unit Economics, Waterfall/Bridge
+**[Financial (5)]:** Profit Tree, Revenue Tree, TAM/SAM/SOM, Unit Economics, Waterfall/Bridge
 
-**[Operations (6)](https://gcamilo.github.io/management-consulting/#operations):** ADKAR, Kotter's 8-Step, Lewin's Change Model, Influence Model, Customer Journey, NPS
+**[Operations (6)]:** ADKAR, Kotter's 8-Step, Lewin's Change Model, Influence Model, Customer Journey, NPS
 
-**[Innovation (4)](https://gcamilo.github.io/management-consulting/#innovation):** Jobs to Be Done, Business Model Canvas, Value Proposition Canvas, Advantage Matrix
+**[Innovation (4)]:** Jobs to Be Done, Business Model Canvas, Value Proposition Canvas, Advantage Matrix
 
-**[Pricing (5)](https://gcamilo.github.io/management-consulting/#pricing):** Value-Based, Cost-Plus, Competitive, Dynamic, Freemium
+**[Pricing (5)]:** Value-Based, Cost-Plus, Competitive, Dynamic, Freemium
 
 ## How it was built
 
@@ -113,9 +103,9 @@ Every framework reference file includes (per framework):
 
 ## Eval results
 
-### Latest: Post-polish (Apr 29 2026) — [skill-eval](https://github.com/gcamilo/skill-eval) v2 rubric
+### Based on: (https://gcamilo.github.io/management-consulting/)
 
-Re-run after the Apr 29 polish (mode-detection cues, `KILL CONDITIONS` section, `[E]` evidence label, context-check rename). Gemini-flash judge, Sonnet generation, `skill_only` approach (no examples bundle).
+Re-run after the Nov 29 polish (mode-detection cues, `KILL CONDITIONS` section, `[E]` evidence label, context-check rename). Gemini-flash judge, Sonnet generation, `skill_only` approach (no examples bundle).
 
 **Skill wins 3/3 prompts:**
 
@@ -138,7 +128,7 @@ Re-run after the Apr 29 polish (mode-detection cues, `KILL CONDITIONS` section, 
 
 The hard prompts show the polished skill correctly applying **Quick Structure mode** — shorter, focused responses that ask for the data needed before going deeper. On the framework-salad adversarial prompt, Decision Quality scored 10.0 (judge agreed that pushing back on the 4-framework request was the right call), even though Process Discipline scored lower because the response was short. The rubric still rewards heavy structure; the skill now correctly trades structure for responsiveness on vague/adversarial inputs.
 
-### Pre-polish baseline (Apr 24 2026)
+### Pre-polish baseline (Apr 2026)
 
 #### Anthropic skill-creator blind A/B (`/skill-creator`, Opus judge)
 
